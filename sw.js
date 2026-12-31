@@ -2,7 +2,7 @@
    VERSION: bump this string every rebuild. The app updates by itself —
    no code editing needed. Network-first for pages, so online = always fresh,
    offline = last saved copy. */
-var VERSION='2026-12-31-1';
+var VERSION='2026-12-31-4';
 var CACHE='phh-'+VERSION;
 var CORE=['./','index.html','hub.html','prayer-book.html','troma.html'];
 self.addEventListener('install',function(e){
